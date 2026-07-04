@@ -53,7 +53,7 @@ function loadingAnimation(){
 tl.from(".line h1",{
     y:150,
     stagger:0.25,
-    duration:0.6,
+    duration:1,
     delay:0.5,
 })
 tl.from("#line1-part1",{
@@ -68,7 +68,7 @@ tl.from("#line1-part1",{
          else{
            h5timer.innerHTML = grow;
          }
-       },27);
+       },50);
     },
 })
 tl.to(".line h2",{
